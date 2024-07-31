@@ -11,6 +11,8 @@ export class ImageDetailsViewModel {
 
   RepoTags: ImageInspect['RepoTags'];
 
+  RepoDigests: ImageInspect['RepoDigests'];
+
   Size: ImageInspect['Size'];
 
   DockerVersion: ImageInspect['DockerVersion'];
@@ -46,6 +48,7 @@ export class ImageDetailsViewModel {
     this.Created = data.Created;
     // this.Repository = data.Repository; // doesn't seem to be used?
     this.RepoTags = data.RepoTags;
+    this.RepoDigests = data.RepoDigests;
     this.Size = data.Size;
     this.DockerVersion = data.DockerVersion;
     this.Os = data.Os;
